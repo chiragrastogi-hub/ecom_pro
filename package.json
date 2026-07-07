@@ -1,0 +1,14 @@
+{
+  "name": "golden-response",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-grade 3-tier e-commerce platform (React + FastAPI + SQLite).",
+  "scripts": {
+    "frontend": "npm --prefix Frontend run dev",
+    "frontend:install": "npm --prefix Frontend install",
+    "frontend:build": "npm --prefix Frontend run build"
+  },
+  "workspaces": [
+    "Frontend"
+  ]
+}
